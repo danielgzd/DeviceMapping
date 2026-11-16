@@ -1,0 +1,38 @@
+{
+  "version": 5,
+  "buildTime": "2026-11-16T16:05:05+08:00",
+  "devices": [
+    {
+      "name": "Apple HomeView",
+      "identifier": "HomeAccessory17,1",
+      "boards": [
+        {
+          "boardconfig": "J490AP",
+          "platform": "t8140",
+          "cpid": 33088,
+          "bdid": 2
+        }
+      ],
+      "boardconfig": "J490AP",
+      "platform": "t8140",
+      "cpid": 33088,
+      "bdid": 2
+    },
+    {
+      "name": "Apple HomeView (Wall Mounted)",
+      "identifier": "HomeAccessory17,2",
+      "boards": [
+        {
+          "boardconfig": "J491AP",
+          "platform": "t8140",
+          "cpid": 33088,
+          "bdid": 6
+        }
+      ],
+      "boardconfig": "J491AP",
+      "platform": "t8140",
+      "cpid": 33088,
+      "bdid": 6
+    }
+  ]
+}

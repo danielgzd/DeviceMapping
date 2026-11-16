@@ -1,6 +1,6 @@
 {
-  "version": 4,
-  "buildTime": "2026-11-01T15:41:05+08:00",
+  "version": 5,
+  "buildTime": "2026-11-16T16:05:05+08:00",
   "devices": [
     {
       "name": "Developer Transition Kit",
@@ -177,6 +177,38 @@
       "platform": "",
       "cpid": 33537,
       "bdid": 24
+    },
+    {
+      "name": "Apple HomeView",
+      "identifier": "HomeAccessory17,1",
+      "boards": [
+        {
+          "boardconfig": "J490AP",
+          "platform": "t8140",
+          "cpid": 33088,
+          "bdid": 2
+        }
+      ],
+      "boardconfig": "J490AP",
+      "platform": "t8140",
+      "cpid": 33088,
+      "bdid": 2
+    },
+    {
+      "name": "Apple HomeView (Wall Mounted)",
+      "identifier": "HomeAccessory17,2",
+      "boards": [
+        {
+          "boardconfig": "J491AP",
+          "platform": "t8140",
+          "cpid": 33088,
+          "bdid": 6
+        }
+      ],
+      "boardconfig": "J491AP",
+      "platform": "t8140",
+      "cpid": 33088,
+      "bdid": 6
     },
     {
       "name": "Mac Studio (M1 Max)",
@@ -787,6 +819,70 @@
       "bdid": 2
     },
     {
+      "name": "MacBook Pro (16-inch PROLED XDR, M5 Max)",
+      "identifier": "Mac17,10",
+      "boards": [
+        {
+          "boardconfig": "K116cAP",
+          "platform": "t6050",
+          "cpid": 24656,
+          "bdid": 6
+        }
+      ],
+      "boardconfig": "K116cAP",
+      "platform": "t6050",
+      "cpid": 24656,
+      "bdid": 6
+    },
+    {
+      "name": "MacBook Pro (14-inch PROLED XDR, M5 Max)",
+      "identifier": "Mac17,11",
+      "boards": [
+        {
+          "boardconfig": "K114cAP",
+          "platform": "t6050",
+          "cpid": 24656,
+          "bdid": 4
+        }
+      ],
+      "boardconfig": "K114cAP",
+      "platform": "t6050",
+      "cpid": 24656,
+      "bdid": 4
+    },
+    {
+      "name": "MacBook Pro (16-inch PROLED XDR, M5 Pro)",
+      "identifier": "Mac17,12",
+      "boards": [
+        {
+          "boardconfig": "K116sAP",
+          "platform": "t6050",
+          "cpid": 24656,
+          "bdid": 22
+        }
+      ],
+      "boardconfig": "K116sAP",
+      "platform": "t6050",
+      "cpid": 24656,
+      "bdid": 22
+    },
+    {
+      "name": "MacBook Pro (14-inch PROLED XDR, M5 Pro)",
+      "identifier": "Mac17,13",
+      "boards": [
+        {
+          "boardconfig": "K114sAP",
+          "platform": "t6050",
+          "cpid": 24656,
+          "bdid": 20
+        }
+      ],
+      "boardconfig": "K114sAP",
+      "platform": "t6050",
+      "cpid": 24656,
+      "bdid": 20
+    },
+    {
       "name": "Mac Studio (M5 Max)",
       "identifier": "Mac17,14",
       "boards": [
@@ -961,6 +1057,38 @@
       "platform": "t6050",
       "cpid": 24656,
       "bdid": 8
+    },
+    {
+      "name": "MacBook Pro (14-inch, M6)",
+      "identifier": "Mac18,1",
+      "boards": [
+        {
+          "boardconfig": "J804AP",
+          "platform": "t8152",
+          "cpid": 33106,
+          "bdid": 34
+        }
+      ],
+      "boardconfig": "J804AP",
+      "platform": "t8152",
+      "cpid": 33106,
+      "bdid": 34
+    },
+    {
+      "name": "iMac (24-inch, M6)",
+      "identifier": "Mac18,2",
+      "boards": [
+        {
+          "boardconfig": "J833ctAP",
+          "platform": "t8152",
+          "cpid": 33106,
+          "bdid": 38
+        }
+      ],
+      "boardconfig": "J833ctAP",
+      "platform": "t8152",
+      "cpid": 33106,
+      "bdid": 38
     },
     {
       "name": "Mac mini (M6)",
@@ -2595,12 +2723,36 @@
       "bdid": 14
     },
     {
+      "name": "iPad mini (A20 Pro, WiFi)",
       "identifier": "iPad19,1",
-      "name": "iPad mini (A20 Pro)"
+      "boards": [
+        {
+          "boardconfig": "J510AP",
+          "platform": "t8160",
+          "cpid": 33120,
+          "bdid": 4
+        }
+      ],
+      "boardconfig": "J510AP",
+      "platform": "t8160",
+      "cpid": 33120,
+      "bdid": 4
     },
     {
+      "name": "iPad mini (A20 Pro, Cellular)",
       "identifier": "iPad19,2",
-      "name": "iPad mini (A20 Pro)"
+      "boards": [
+        {
+          "boardconfig": "J511AP",
+          "platform": "t8160",
+          "cpid": 33120,
+          "bdid": 6
+        }
+      ],
+      "boardconfig": "J511AP",
+      "platform": "t8160",
+      "cpid": 33120,
+      "bdid": 6
     },
     {
       "name": "iPad 2 (WiFi)",
